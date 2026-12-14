@@ -1,0 +1,43 @@
+{
+  "sampleKind": "lines",
+  "sampleFile": "sample.txt",
+  "sampleValues": [
+    "재테크"
+  ],
+  "sampleOptions": {},
+  "mock": {
+    "/rest/youtube_hashtag": {
+      "videos": [
+        {
+          "title": "재테크 입문",
+          "channel": "머니채널",
+          "views": 99000,
+          "url": "https://www.youtube.com/watch?v=9"
+        }
+      ],
+      "cost": 20
+    }
+  },
+  "expect": {
+    "제목": "재테크 입문",
+    "조회수": 99000
+  },
+  "expectedRows": [
+    {
+      "입력값": "재테크",
+      "해시태그": "재테크",
+      "제목": "재테크 입문",
+      "채널": "머니채널",
+      "조회수": 99000,
+      "주소": "https://www.youtube.com/watch?v=9",
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/youtube_hashtag"
+  ],
+  "expectedFirstParams": {
+    "hashtag": "재테크",
+    "count": "20"
+  }
+}

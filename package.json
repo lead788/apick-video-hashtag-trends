@@ -1,0 +1,25 @@
+{
+  "name": "apick-video-hashtag-trends",
+  "version": "1.0.0",
+  "description": "유튜브 해시태그 영상 모음 — 해시태그에 붙은 영상을 모아 조회수 순으로 보여 줍니다. 트렌드 파악용입니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "video-hashtag-trends": "bin/video-hashtag-trends.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/video-hashtag-trends.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "youtube",
+    "trend"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
